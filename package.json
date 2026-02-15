@@ -1,0 +1,12 @@
+{
+  "name": "captain-js",
+  "version": "1.0.0",
+  "description": "my sample library",
+  "main": "captain.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["captain", "js", "library","sample"],
+  "author": "jnanda",
+  "license": "MIT"
+}
