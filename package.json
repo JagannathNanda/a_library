@@ -1,12 +1,17 @@
 {
   "name": "@jnanda/a_library",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "my sample library",
   "main": "captain.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["captain", "js", "library","sample"],
+  "keywords": [
+    "captain",
+    "js",
+    "library",
+    "sample"
+  ],
   "author": "jnanda",
   "license": "MIT"
 }
